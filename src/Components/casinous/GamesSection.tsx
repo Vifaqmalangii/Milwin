@@ -208,7 +208,7 @@ export default function GamesSection() {
         </div>
 
         {/* Section Header */}
-        <div className="text-center max-w-2xl mx-auto mb-12 space-y-3">
+        <div id="top-games" className="text-center max-w-2xl mx-auto mb-12 space-y-3 scroll-mt-28">
           <h2 className="text-3xl sm:text-5xl font-black uppercase text-white tracking-wide">
             Top 10 Games in <span className="text-gold-gradient">Mil Win APK</span>
           </h2>

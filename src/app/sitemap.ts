@@ -89,32 +89,9 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
-  // Game Category Pages
-  const gamePages = [
-    {
-      url: `${baseUrl}/games/teen-patti`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly' as const,
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/games/slots`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly' as const,
-      priority: 0.85,
-    },
-    {
-      url: `${baseUrl}/games/roulette`,
-      lastModified: new Date(),
-      changeFrequency: 'weekly' as const,
-      priority: 0.85,
-    },
-  ];
-
   return [
     ...mainPages,
     ...contentPages,
     ...legalPages,
-    ...gamePages,
   ];
 }

@@ -11,10 +11,6 @@ export async function GET() {
     <lastmod>${lastModified}</lastmod>
   </sitemap>
   <sitemap>
-    <loc>${baseUrl}/games-sitemap.xml</loc>
-    <lastmod>${lastModified}</lastmod>
-  </sitemap>
-  <sitemap>
     <loc>${baseUrl}/legal-sitemap.xml</loc>
     <lastmod>${lastModified}</lastmod>
   </sitemap>

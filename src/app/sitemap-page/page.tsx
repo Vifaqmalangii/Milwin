@@ -44,15 +44,6 @@ export default function SitemapPage() {
         { name: 'Disclaimer', url: '/disclaimer', priority: 0.6, frequency: 'Monthly' },
       ],
     },
-    {
-      title: 'Game Pages',
-      description: 'Game-specific pages',
-      pages: [
-        { name: 'Teen Patti', url: '/games/teen-patti', priority: 0.85, frequency: 'Weekly' },
-        { name: 'Slots', url: '/games/slots', priority: 0.85, frequency: 'Weekly' },
-        { name: 'Roulette', url: '/games/roulette', priority: 0.85, frequency: 'Weekly' },
-      ],
-    },
   ];
 
   return (

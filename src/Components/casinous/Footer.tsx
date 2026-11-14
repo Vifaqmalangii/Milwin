@@ -1,8 +1,19 @@
+"use client";
+
 import Link from "next/link";
 import Image from "next/image";
 import { FaShieldAlt } from "react-icons/fa";
 
 export default function Footer() {
+  const handleGameScroll = (e: React.MouseEvent<HTMLAnchorElement>) => {
+    const el = document.getElementById("top-games");
+    if (el) {
+      e.preventDefault();
+      el.scrollIntoView({ behavior: "smooth" });
+      window.history.pushState(null, "", "#top-games");
+    }
+  };
+
   return (
     <footer className="bg-[#07090e] border-t border-amber-500/20 text-slate-400 text-xs py-8 sm:py-10 lg:py-12 relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10 relative z-10">
@@ -37,10 +48,10 @@ export default function Footer() {
           <div className="flex flex-col gap-3">
             <h3 className="text-white font-bold text-sm">Games</h3>
             <nav className="flex flex-col gap-2">
-              <a href="#games" className="hover:text-amber-400 transition-colors">Teen Patti</a>
-              <a href="#games" className="hover:text-amber-400 transition-colors">Slots</a>
-              <a href="#games" className="hover:text-amber-400 transition-colors">Roulette</a>
-              <a href="#games" className="hover:text-amber-400 transition-colors">All Games</a>
+              <Link href="/#top-games" onClick={handleGameScroll} className="hover:text-amber-400 transition-colors">Teen Patti</Link>
+              <Link href="/#top-games" onClick={handleGameScroll} className="hover:text-amber-400 transition-colors">Slots</Link>
+              <Link href="/#top-games" onClick={handleGameScroll} className="hover:text-amber-400 transition-colors">Roulette</Link>
+              <Link href="/#top-games" onClick={handleGameScroll} className="hover:text-amber-400 transition-colors">All Games</Link>
             </nav>
           </div>
 
