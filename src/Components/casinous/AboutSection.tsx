@@ -30,11 +30,15 @@ export default function AboutSection() {
             </h2>
 
             <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
-              Milwin APK is an online game app that allows players to play games and earn real cash. The app is simple and easy to use, so beginners and experienced players can start quickly. The interface is user-friendly, and all options like games, wallet, deposit, and withdrawal are easy to find. Players can focus on the games because the design is clear and organized.
+              Milwin APK is an online game app that allows players to play games and earn real cash. Popularly known as Mil Win across Pakistan, the app is simple and easy to use, so beginners and experienced players can start quickly. The interface is user-friendly, and all options like games, wallet, deposit, and withdrawal are easy to find. Players can focus on the games because the design is clear and organized.
             </p>
 
             <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
               Furthermore, the game also has a fast withdrawal system. Users can get their money quickly using JazzCash, EasyPaisa, or bank transfer. The application gives bonuses and rewards, including daily login rewards, deposit bonuses, and referral rewards. These rewards help players earn more cash and enjoy extra chances to play. It works well even on slow internet, so gameplay is smooth. The Milwin Game is safe and secure, providing real earning opportunities for everyone.
+            </p>
+
+            <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
+              Built specifically for modern Android smartphones, Milwin provides a lightweight installation package that runs smoothly without overheating or lagging. Every round across card, slot, and prediction games is powered by certified random number generation (RNG) to ensure transparent outcomes and equal winning chances for every participant. Whether you are exploring practice rounds or competing for large cash jackpots, our platform guarantees 24/7 account protection and round-the-clock customer assistance.
             </p>
 
             <Link

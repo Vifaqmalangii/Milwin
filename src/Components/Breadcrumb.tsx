@@ -21,6 +21,26 @@ export default function Breadcrumb() {
       { name: 'Home', href: '/' },
       { name: 'Blog', href: '/blog' },
     ],
+    '/blog/mil-win-apk-download-old-version': [
+      { name: 'Home', href: '/' },
+      { name: 'Blog', href: '/blog' },
+      { name: 'Old Version Guide', href: '/blog/mil-win-apk-download-old-version' },
+    ],
+    '/blog/how-to-withdraw-money-from-milwin-game-to-jazzcash-and-easypaisa': [
+      { name: 'Home', href: '/' },
+      { name: 'Blog', href: '/blog' },
+      { name: 'Withdrawal Guide', href: '/blog/how-to-withdraw-money-from-milwin-game-to-jazzcash-and-easypaisa' },
+    ],
+    '/blog/teen-patti-rules-how-to-play-and-win-milwin-game': [
+      { name: 'Home', href: '/' },
+      { name: 'Blog', href: '/blog' },
+      { name: 'Teen Patti Rules', href: '/blog/teen-patti-rules-how-to-play-and-win-milwin-game' },
+    ],
+    '/blog/is-milwin-game-real-or-fake': [
+      { name: 'Home', href: '/' },
+      { name: 'Blog', href: '/blog' },
+      { name: 'Real or Fake Guide', href: '/blog/is-milwin-game-real-or-fake' },
+    ],
     '/contact': [
       { name: 'Home', href: '/' },
       { name: 'Contact Us', href: '/contact' },
@@ -60,6 +80,21 @@ export default function Breadcrumb() {
     '/sitemap-page': [
       { name: 'Home', href: '/' },
       { name: 'Sitemap', href: '/sitemap-page' },
+    ],
+    '/games/teen-patti': [
+      { name: 'Home', href: '/' },
+      { name: 'Games', href: '/#top-games' },
+      { name: 'Teen Patti', href: '/games/teen-patti' },
+    ],
+    '/games/slots': [
+      { name: 'Home', href: '/' },
+      { name: 'Games', href: '/#top-games' },
+      { name: 'Slots', href: '/games/slots' },
+    ],
+    '/games/roulette': [
+      { name: 'Home', href: '/' },
+      { name: 'Games', href: '/#top-games' },
+      { name: 'Roulette', href: '/games/roulette' },
     ],
   };
 

@@ -20,7 +20,11 @@ export default function HowToPlay({ onOpenAuth }: HowToPlayProps) {
 
           {/* Paragraph */}
           <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
-            Milwin Game is a fun and popular app where players can enjoy many games like slots, cards, roulette, and color prediction. You can earn real money while having fun. The app gives free bonuses like welcome bonus, registration bonus, and daily login rewards, which help players start without spending too much money. It is safe and works on almost all phones. You can withdraw your money quickly using JazzCash or Easypaisa. Players can also invite friends and earn extra rewards. The app is regularly updated with new games and features. Overall, Mil win is easy, exciting, and a great choice for anyone who wants to play and earn money.
+            Milwin Game is a fun and popular app where players can enjoy many games like slots, cards, roulette, and color prediction. You can earn real money while having fun. The app gives free bonuses like welcome bonus, registration bonus, and daily login rewards, which help players start without spending too much money. It is safe and works on almost all phones. You can withdraw your money quickly using JazzCash or Easypaisa. Players can also invite friends and earn extra rewards. The app is regularly updated with new games and features. Overall, Mil Win is easy, exciting, and a great choice for anyone who wants to play and earn money.
+          </p>
+
+          <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
+            Starting your journey is simple: download the official APK, create your verified account, collect your free daily coins, and choose your favorite game mode. With low minimum deposits starting at Rs. 100 on JazzCash and Rs. 200 on EasyPaisa, alongside rapid 5 to 15-minute withdrawals starting at Rs. 300, Milwin provides a trustworthy and rewarding entertainment experience for mobile gamers across Pakistan.
           </p>
 
           {/* Call-to-Action Links */}

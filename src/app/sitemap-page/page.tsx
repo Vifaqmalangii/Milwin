@@ -132,18 +132,10 @@ export default function SitemapPage() {
 
       {/* Summary Stats */}
       <section className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 mt-16 pt-12 border-t border-slate-800">
-        <div className="grid grid-cols-2 sm:grid-cols-3 gap-6">
+        <div className="max-w-xs mx-auto">
           <div className="bg-[#131927] border border-amber-500/20 rounded-lg p-6 text-center">
-            <div className="text-2xl font-black text-amber-400 mb-2">20+</div>
+            <div className="text-2xl font-black text-amber-400 mb-2">12</div>
             <div className="text-slate-400 text-sm">Total Pages</div>
-          </div>
-          <div className="bg-[#131927] border border-cyan-400/20 rounded-lg p-6 text-center">
-            <div className="text-2xl font-black text-cyan-400 mb-2">100%</div>
-            <div className="text-slate-400 text-sm">Indexed</div>
-          </div>
-          <div className="bg-[#131927] border border-emerald-400/20 rounded-lg p-6 text-center">
-            <div className="text-2xl font-black text-emerald-400 mb-2">Daily</div>
-            <div className="text-slate-400 text-sm">Updates</div>
           </div>
         </div>
       </section>

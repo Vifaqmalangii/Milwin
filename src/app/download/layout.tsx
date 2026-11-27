@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 
 export const metadata: Metadata = {
   title: "Download Milwin Game APK Latest Version for Android",
-  description: "Download Milwin APK latest version 1.1.17 for Android. Fast, secure download with step-by-step installation guide. Start playing and earning today!",
+  description: "Download Milwin APK latest version v6.9.116 for Android. Fast, secure download with step-by-step installation guide. Start playing and earning today!",
   keywords: "milwin apk download, milwin game download android, latest version, apk installer, android game",
   openGraph: {
     title: "Download Milwin Game APK - Latest Version",

@@ -4,22 +4,9 @@ import Navbar from "@/Components/casinous/Navbar";
 import Footer from "@/Components/casinous/Footer";
 import Link from "next/link";
 import Image from "next/image";
-import { FaCalendarAlt, FaUser, FaArrowRight, FaBlog } from "react-icons/fa";
+import { FaCalendarAlt, FaUser, FaArrowRight, FaBlog, FaClock } from "react-icons/fa";
 import Breadcrumb from "@/Components/Breadcrumb";
-
-interface BlogPost {
-  id: string;
-  title: string;
-  excerpt: string;
-  image: string;
-  altText?: string;
-  category: string;
-  date: string;
-  author: string;
-}
-
-const blogPosts: BlogPost[] = [
-];
+import { blogPosts } from "@/data/blogPosts";
 
 export default function BlogPage() {
   return (
@@ -57,7 +44,7 @@ export default function BlogPage() {
             >
               <div>
                 {/* Image */}
-                <div className="relative w-full aspect-[16/9] bg-[#131927]">
+                <Link href={`/blog/${post.slug}`} className="block relative w-full aspect-[16/9] bg-[#131927] overflow-hidden">
                   <Image
                     src={post.image}
                     alt={post.altText || post.title}
@@ -67,7 +54,7 @@ export default function BlogPage() {
                   <span className="absolute top-3 left-3 px-3 py-1 rounded-full bg-black/80 backdrop-blur-md text-[10px] font-bold text-amber-400 border border-amber-500/30 uppercase">
                     {post.category}
                   </span>
-                </div>
+                </Link>
 
                 {/* Content */}
                 <div className="p-6 space-y-3">
@@ -80,9 +67,11 @@ export default function BlogPage() {
                     </span>
                   </div>
 
-                  <h2 className="text-lg font-bold text-white group-hover:text-amber-400 transition-colors leading-snug">
-                    {post.title}
-                  </h2>
+                  <Link href={`/blog/${post.slug}`}>
+                    <h2 className="text-lg font-bold text-white group-hover:text-amber-400 transition-colors leading-snug">
+                      {post.title}
+                    </h2>
+                  </Link>
 
                   <p className="text-xs text-slate-300 leading-relaxed line-clamp-3">
                     {post.excerpt}
@@ -92,7 +81,7 @@ export default function BlogPage() {
 
               <div className="p-6 pt-0">
                 <Link
-                  href="/"
+                  href={`/blog/${post.slug}`}
                   className="inline-flex items-center gap-2 text-xs font-bold uppercase tracking-wider text-amber-400 group-hover:text-amber-300 transition-colors"
                 >
                   Read More <FaArrowRight className="text-[10px] group-hover:translate-x-1 transition-transform" />

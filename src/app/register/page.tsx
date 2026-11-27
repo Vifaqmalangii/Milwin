@@ -45,13 +45,33 @@ export default function RegisterPage() {
                   <FaUser />
                 </div>
                 <div>
-                  <p className="text-xs uppercase tracking-wider text-slate-400">Important Note</p>
-                  <h2 className="text-lg font-bold text-white">Use valid email and strong password</h2>
+                  <p className="text-xs uppercase tracking-wider text-slate-400">How Registration Works</p>
+                  <h2 className="text-lg font-bold text-white">Register via Popup Modal or Inside the App</h2>
                 </div>
               </div>
               <p className="text-slate-300 text-sm leading-7">
-                Make sure your email address is correct and that you choose a strong password. This keeps your account and funds secure.
+                This page does not have an inline form. You can open the quick <strong className="text-white">Sign Up popup modal</strong> right here, or download and register directly inside the Milwin Android app:{" "}
+                <a href="https://milwin.app/?dl=e0c3wx" target="_blank" rel="noopener noreferrer" className="text-amber-400 hover:underline font-semibold break-all">
+                  https://milwin.app/?dl=e0c3wx
+                </a>
               </p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                <button
+                  type="button"
+                  onClick={() => handleOpenAuth("signup")}
+                  className="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs uppercase tracking-wider transition-colors"
+                >
+                  Open Sign Up Popup
+                </button>
+                <a
+                  href="https://milwin.app/?dl=e0c3wx"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-5 py-2.5 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-500/40 text-emerald-300 font-bold text-xs uppercase tracking-wider transition-colors"
+                >
+                  Register in Milwin App
+                </a>
+              </div>
             </div>
 
             <div className="space-y-6">
@@ -59,9 +79,13 @@ export default function RegisterPage() {
                 <div className="mt-1 text-amber-400 text-xl"><FaArrowRight /></div>
                 <div>
                   <p className="text-xs uppercase tracking-wider text-slate-400">Step 1</p>
-                  <h3 className="text-xl font-semibold text-white">Open the Registration Page</h3>
+                  <h3 className="text-xl font-semibold text-white">Open the Sign Up Popup or App</h3>
                   <p className="text-slate-300 text-sm leading-7">
-                    Go to the register page from the main menu or the homepage. The page will guide you through the signup process.
+                    Click the &quot;Open Sign Up Popup&quot; button above to launch the registration modal on this website, or install the official Milwin app from{" "}
+                    <a href="https://milwin.app/?dl=e0c3wx" target="_blank" rel="noopener noreferrer" className="text-amber-400 hover:underline">
+                      https://milwin.app/?dl=e0c3wx
+                    </a>{" "}
+                    to register directly on your phone.
                   </p>
                 </div>
               </div>
@@ -70,9 +94,9 @@ export default function RegisterPage() {
                 <div className="mt-1 text-amber-400 text-xl"><FaArrowRight /></div>
                 <div>
                   <p className="text-xs uppercase tracking-wider text-slate-400">Step 2</p>
-                  <h3 className="text-xl font-semibold text-white">Choose a Username</h3>
+                  <h3 className="text-xl font-semibold text-white">Enter Your Details in the Popup</h3>
                   <p className="text-slate-300 text-sm leading-7">
-                    Pick a username or display name you like. This is how you will appear in your account and on leaderboards.
+                    In the Sign Up popup modal, enter your username, valid email address (or mobile number inside the app), and choose a strong password.
                   </p>
                 </div>
               </div>
@@ -81,9 +105,9 @@ export default function RegisterPage() {
                 <div className="mt-1 text-amber-400 text-xl"><FaArrowRight /></div>
                 <div>
                   <p className="text-xs uppercase tracking-wider text-slate-400">Step 3</p>
-                  <h3 className="text-xl font-semibold text-white">Enter Your Email</h3>
+                  <h3 className="text-xl font-semibold text-white">Set a Strong Password</h3>
                   <p className="text-slate-300 text-sm leading-7">
-                    Use a valid email address you can access. You may need it to verify your account or recover your password later.
+                    Pick a password that is hard to guess using letters and numbers, and do not reuse passwords from other websites.
                   </p>
                 </div>
               </div>
@@ -92,20 +116,9 @@ export default function RegisterPage() {
                 <div className="mt-1 text-amber-400 text-xl"><FaArrowRight /></div>
                 <div>
                   <p className="text-xs uppercase tracking-wider text-slate-400">Step 4</p>
-                  <h3 className="text-xl font-semibold text-white">Set a Strong Password</h3>
+                  <h3 className="text-xl font-semibold text-white">Submit &amp; Verify</h3>
                   <p className="text-slate-300 text-sm leading-7">
-                    Pick a password that is hard to guess. Use letters, numbers, and symbols if possible, and do not reuse passwords from other sites.
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-4">
-                <div className="mt-1 text-amber-400 text-xl"><FaArrowRight /></div>
-                <div>
-                  <p className="text-xs uppercase tracking-wider text-slate-400">Step 5</p>
-                  <h3 className="text-xl font-semibold text-white">Confirm and Finish</h3>
-                  <p className="text-slate-300 text-sm leading-7">
-                    Once you submit the form, check your email for any verification link or confirmation message. Then you can login and start using your account.
+                    Submit the popup modal (or complete OTP verification inside the Milwin app) to activate your account and start playing.
                   </p>
                 </div>
               </div>

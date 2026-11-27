@@ -45,13 +45,33 @@ export default function LoginPage() {
                   <FaUser />
                 </div>
                 <div>
-                  <p className="text-xs uppercase tracking-wider text-slate-400">Important Note</p>
-                  <h2 className="text-lg font-bold text-white">Use your registered email or user ID</h2>
+                  <p className="text-xs uppercase tracking-wider text-slate-400">How Login Works</p>
+                  <h2 className="text-lg font-bold text-white">Sign In via Popup Modal or Inside the App</h2>
                 </div>
               </div>
               <p className="text-slate-300 text-sm leading-7">
-                Make sure you enter the same credentials you used when you created your account. Incorrect details may prevent access to your wallet and account features.
+                This page does not have an inline form. You can open the quick <strong className="text-white">Sign In popup modal</strong> below, or log in directly inside the Milwin Android app:{" "}
+                <a href="https://milwin.app/?dl=e0c3wx" target="_blank" rel="noopener noreferrer" className="text-amber-400 hover:underline font-semibold break-all">
+                  https://milwin.app/?dl=e0c3wx
+                </a>
               </p>
+              <div className="mt-4 flex flex-wrap gap-3">
+                <button
+                  type="button"
+                  onClick={() => handleOpenAuth("signin")}
+                  className="px-5 py-2.5 rounded-xl bg-amber-500 hover:bg-amber-400 text-black font-bold text-xs uppercase tracking-wider transition-colors"
+                >
+                  Open Login Popup
+                </button>
+                <a
+                  href="https://milwin.app/?dl=e0c3wx"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="px-5 py-2.5 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-500/40 text-emerald-300 font-bold text-xs uppercase tracking-wider transition-colors"
+                >
+                  Login in Milwin App
+                </a>
+              </div>
             </div>
 
             <div className="space-y-6">
@@ -59,9 +79,13 @@ export default function LoginPage() {
                 <div className="mt-1 text-amber-400 text-xl"><FaArrowRight /></div>
                 <div>
                   <p className="text-xs uppercase tracking-wider text-slate-400">Step 1</p>
-                  <h3 className="text-xl font-semibold text-white">Open the Login Page</h3>
+                  <h3 className="text-xl font-semibold text-white">Open the Login Popup or App</h3>
                   <p className="text-slate-300 text-sm leading-7">
-                    Navigate to the login page from the main menu or the login button on the homepage.
+                    Click &quot;Open Login Popup&quot; above to launch the sign-in modal on this website, or open the Milwin Android app (available at{" "}
+                    <a href="https://milwin.app/?dl=e0c3wx" target="_blank" rel="noopener noreferrer" className="text-amber-400 hover:underline">
+                      https://milwin.app/?dl=e0c3wx
+                    </a>
+                    ) to log in directly.
                   </p>
                 </div>
               </div>
@@ -70,9 +94,9 @@ export default function LoginPage() {
                 <div className="mt-1 text-amber-400 text-xl"><FaArrowRight /></div>
                 <div>
                   <p className="text-xs uppercase tracking-wider text-slate-400">Step 2</p>
-                  <h3 className="text-xl font-semibold text-white">Enter Your Credentials</h3>
+                  <h3 className="text-xl font-semibold text-white">Enter Your Credentials in the Popup</h3>
                   <p className="text-slate-300 text-sm leading-7">
-                    Type your registered email address or user ID, and your password. Use the exact spelling and case used during registration.
+                    In the Sign In popup modal, type your registered email address (or mobile number inside the app) and password. Use the exact case used during registration.
                   </p>
                 </div>
               </div>
@@ -81,9 +105,9 @@ export default function LoginPage() {
                 <div className="mt-1 text-amber-400 text-xl"><FaArrowRight /></div>
                 <div>
                   <p className="text-xs uppercase tracking-wider text-slate-400">Step 3</p>
-                  <h3 className="text-xl font-semibold text-white">Submit the Form</h3>
+                  <h3 className="text-xl font-semibold text-white">Sign In to Your Account</h3>
                   <p className="text-slate-300 text-sm leading-7">
-                    Click the sign-in button. If your details are correct, you will be logged in and redirected to your account dashboard.
+                    Click the sign-in button inside the popup modal. Once verified, you can access your account features.
                   </p>
                 </div>
               </div>
@@ -92,20 +116,9 @@ export default function LoginPage() {
                 <div className="mt-1 text-amber-400 text-xl"><FaArrowRight /></div>
                 <div>
                   <p className="text-xs uppercase tracking-wider text-slate-400">Step 4</p>
-                  <h3 className="text-xl font-semibold text-white">Forgot Your Password?</h3>
+                  <h3 className="text-xl font-semibold text-white">Forgot Password or Need Help?</h3>
                   <p className="text-slate-300 text-sm leading-7">
-                    If you cannot remember your password, use the password recovery link or contact support from the contact page.
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-4">
-                <div className="mt-1 text-amber-400 text-xl"><FaArrowRight /></div>
-                <div>
-                  <p className="text-xs uppercase tracking-wider text-slate-400">Step 5</p>
-                  <h3 className="text-xl font-semibold text-white">Secure Your Account</h3>
-                  <p className="text-slate-300 text-sm leading-7">
-                    Always keep your login credentials private. Do not share your password with anyone to protect your wallet and winnings.
+                    If you forget your password, use the recovery option in the app or reach out via our Contact Us page. Never share your login details with anyone.
                   </p>
                 </div>
               </div>

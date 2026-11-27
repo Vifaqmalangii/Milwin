@@ -60,6 +60,30 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/blog/mil-win-apk-download-old-version`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/blog/how-to-withdraw-money-from-milwin-game-to-jazzcash-and-easypaisa`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/blog/teen-patti-rules-how-to-play-and-win-milwin-game`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/blog/is-milwin-game-real-or-fake`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.85,
+    },
+    {
       url: `${baseUrl}/contact`,
       lastModified: new Date(),
       changeFrequency: 'weekly' as const,
@@ -89,9 +113,32 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
   ];
 
+  // Game Category Pages
+  const gamePages = [
+    {
+      url: `${baseUrl}/games/teen-patti`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/games/slots`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/games/roulette`,
+      lastModified: new Date(),
+      changeFrequency: 'weekly' as const,
+      priority: 0.8,
+    },
+  ];
+
   return [
     ...mainPages,
     ...contentPages,
+    ...gamePages,
     ...legalPages,
   ];
 }

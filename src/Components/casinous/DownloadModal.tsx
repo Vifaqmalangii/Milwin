@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { toast } from "react-toastify";
+import Link from "next/link";
 import {
   FaTimes,
   FaAndroid,
@@ -24,24 +24,8 @@ interface DownloadModalProps {
 
 export default function DownloadModal({ isOpen, onClose }: DownloadModalProps) {
   const [activeTab, setActiveTab] = useState<"android" | "ios" | "qr">("android");
-  const [isDownloading, setIsDownloading] = useState(false);
 
   if (!isOpen) return null;
-
-  const handleDownloadApk = () => {
-    setIsDownloading(true);
-    toast.info("Preparing Milwin APK download...", {
-      autoClose: 1500,
-    });
-
-    setTimeout(() => {
-      setIsDownloading(false);
-      window.open("https://milwin.app/?dl=e0c3wx", "_blank");
-      toast.success("Download started!", {
-        autoClose: 3000,
-      });
-    }, 1000);
-  };
 
   return (
     <div className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/80 backdrop-blur-md animate-fadeIn overflow-y-auto">
@@ -105,7 +89,7 @@ export default function DownloadModal({ isOpen, onClose }: DownloadModalProps) {
             <div className="bg-gradient-to-br from-[#182030] to-[#0f1420] border border-amber-500/20 rounded-2xl p-5 sm:p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
               <div className="space-y-1 text-center sm:text-left">
                 <div className="flex items-center justify-center sm:justify-start gap-2">
-                  <span className="text-lg font-bold text-white">Milwin Game v2.4.1 Official APK</span>
+                  <span className="text-lg font-bold text-white">Milwin Game v6.9.116 Official APK</span>
                   <span className="bg-emerald-500/20 text-emerald-400 text-xs px-2 py-0.5 rounded border border-emerald-500/40 font-semibold flex items-center gap-1">
                     <FaCheckCircle className="text-[10px]" /> Verified Safe
                   </span>
@@ -119,14 +103,14 @@ export default function DownloadModal({ isOpen, onClose }: DownloadModalProps) {
                 </div>
               </div>
 
-              <button
-                onClick={handleDownloadApk}
-                disabled={isDownloading}
+              <Link
+                href="/download"
+                onClick={onClose}
                 className="w-full sm:w-auto px-6 py-3.5 bg-gradient-to-r from-amber-400 via-amber-500 to-amber-600 hover:from-amber-500 hover:to-amber-700 text-black font-extrabold rounded-xl shadow-lg shadow-amber-500/25 uppercase tracking-wider text-sm flex items-center justify-center gap-2 transform active:scale-95 transition-all"
               >
-                <FaDownload className={isDownloading ? "animate-bounce" : ""} />
-                {isDownloading ? "Downloading..." : "Download APK Now"}
-              </button>
+                <FaDownload />
+                Download APK Now
+              </Link>
             </div>
 
             <div>

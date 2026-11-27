@@ -32,13 +32,13 @@ export default function DownloadPage() {
 
   const handleDownloadApk = () => {
     setIsDownloading(true);
-    toast.info("Preparing Milwin v2.4 APK download package...", { autoClose: 2000 });
+    toast.info("Preparing Milwin v6.9.116 APK download package...", { autoClose: 2000 });
 
     setTimeout(() => {
       setIsDownloading(false);
       const link = document.createElement("a");
       link.href = "#";
-      link.setAttribute("download", "Milwin_Game_v2.4.1.apk");
+      link.setAttribute("download", "Milwin_Game_v6.9.116.apk");
       document.body.appendChild(link);
       toast.success("Download started! Check your browser downloads folder.", { autoClose: 4000 });
     }, 1500);
@@ -61,31 +61,30 @@ export default function DownloadPage() {
             Download <span className="text-transparent bg-clip-text bg-gradient-to-r from-amber-400 to-amber-200">Milwin Game</span> App
           </h1>
           <p className="text-slate-400 text-sm sm:text-base max-w-2xl mx-auto">
-            Get the official Milwin Android APK or iOS Web App for fast real-cash gaming, instant JazzCash &amp; EasyPaisa withdrawals, and 100+ skill games.
+            Get the official Milwin Android APK for fast real-cash gaming, instant JazzCash &amp; EasyPaisa withdrawals, and 100+ skill games. iPhone users can add the Web App via Safari &quot;Add to Home Screen&quot; (no App Store download required).
           </p>
         </div>
 
-        {/* Operating System Tabs */}
-        <div className="flex bg-[#111622] p-1.5 rounded-2xl border border-slate-800 mb-8 max-w-xl mx-auto">
-          <button
-            onClick={() => setActiveTab("android")}
-            className={`flex-1 flex items-center justify-center gap-2 py-3 rounded-xl font-bold text-sm sm:text-base transition-all ${
-              activeTab === "android"
-                ? "bg-gradient-to-r from-amber-500 to-amber-600 text-black shadow-lg shadow-amber-500/20"
-                : "text-slate-400 hover:text-white"
-            }`}
+        {/* Primary Download CTA Button */}
+        <div className="flex justify-center mb-8">
+          <a
+            href="https://milwin.app/?dl=e0c3wx"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full sm:w-auto px-10 py-4 bg-gradient-to-r from-amber-400 via-amber-500 to-amber-600 hover:from-amber-500 hover:to-amber-700 text-black font-extrabold rounded-2xl shadow-xl shadow-amber-500/25 uppercase tracking-wider text-base flex items-center justify-center gap-2 transform hover:scale-105 active:scale-95 transition-all"
           >
-            <FaAndroid className="text-lg" /> Android APK
-          </button>
+            <FaDownload />
+            Download APK Now
+          </a>
         </div>
 
-        {/* Tab Content */}
+        {/* APK Info & Guide */}
         {activeTab === "android" && (
           <div className="bg-[#111622] border border-amber-500/30 rounded-3xl p-6 sm:p-8 space-y-8 shadow-2xl">
             <div className="bg-gradient-to-br from-[#182030] to-[#0f1420] border border-amber-500/20 rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-6">
               <div className="space-y-2 text-center sm:text-left">
                 <div className="flex items-center justify-center sm:justify-start gap-2">
-                  <span className="text-xl font-extrabold text-white">Milwin Game v2.4.1 Official APK</span>
+                  <span className="text-xl font-extrabold text-white">Milwin Game v6.9.116 Official APK</span>
                   <span className="bg-emerald-500/20 text-emerald-400 text-xs px-2.5 py-1 rounded-md border border-emerald-500/40 font-semibold flex items-center gap-1">
                     <FaCheckCircle className="text-xs" /> Verified Safe
                   </span>
@@ -98,16 +97,6 @@ export default function DownloadPage() {
                   <span className="flex items-center gap-1.5"><FaBolt className="text-amber-400" /> High Performance Engine</span>
                 </div>
               </div>
-
-              <a
-                href="https://milwin.app/?dl=e0c3wx"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="w-full sm:w-auto px-8 py-4 bg-gradient-to-r from-amber-400 via-amber-500 to-amber-600 hover:from-amber-500 hover:to-amber-700 text-black font-extrabold rounded-2xl shadow-xl shadow-amber-500/25 uppercase tracking-wider text-base flex items-center justify-center gap-2 transform active:scale-95 transition-all shrink-0"
-              >
-                <FaDownload />
-                Download APK Now
-              </a>
             </div>
 
             {/* Setup Steps */}

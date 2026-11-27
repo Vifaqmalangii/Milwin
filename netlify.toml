@@ -31,37 +31,6 @@
   status = 301
   force = true
 
-# 301 Permanent Redirects for nonexistent game pages & sitemap
-[[redirects]]
-  from = "/games/teen-patti"
-  to = "/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/games/slots"
-  to = "/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/games/roulette"
-  to = "/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/games/*"
-  to = "/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/games-sitemap.xml"
-  to = "/sitemap.xml"
-  status = 301
-  force = true
-
 [[headers]]
   for = "/*"
   [headers.values]

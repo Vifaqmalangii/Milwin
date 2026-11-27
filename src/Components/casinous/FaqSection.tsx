@@ -13,18 +13,63 @@ interface FaqItem {
 const faqs: FaqItem[] = [
   {
     id: 1,
-    question: "Can I earn real money?",
-    answer: "Yes, by playing games and winning, you can earn real cash.",
+    question: "What is Milwin Game?",
+    answer: "Milwin Game (also known as Mil Win) is an online casino and gaming application in Pakistan designed for mobile players. It offers a wide variety of card, slot, and prediction games where users can play for fun and win real cash. All transactions are handled securely through popular local payment methods like JazzCash and Easypaisa.",
   },
   {
     id: 2,
-    question: "Is it safe to use?",
-    answer: "Of course, the app is secure and safe for transactions.",
+    question: "How do I download the APK?",
+    answer: "You can download the official Milwin APK directly from our website by tapping the Download APK button. Once the file finishes downloading, open it and allow installation from unknown sources in your Android security settings. The installation will complete in seconds and the game icon will appear on your home screen.",
   },
   {
     id: 3,
-    question: "Can I invite my friends?",
-    answer: "Yes, you can earn extra bonuses by referring friends.",
+    question: "Is it free?",
+    answer: "Yes, downloading and installing the Milwin Game APK is 100% free with no hidden charges. New players receive free welcome coins and daily login bonuses to test games without spending their own money. If you wish to win larger real cash rewards, you can optionally deposit funds into your game wallet.",
+  },
+  {
+    id: 4,
+    question: "How do I register?",
+    answer: "To create an account, open the Milwin app and tap on the Register button. Enter your active mobile phone number, set a secure password, and verify the SMS OTP code sent to your phone. Once confirmed, your account is immediately activated with a free registration bonus.",
+  },
+  {
+    id: 5,
+    question: "How do I log in?",
+    answer: "Open the Milwin app or web portal and click the Login button on the top navigation bar. Enter your registered mobile number and password, then tap Sign In to access your account. If you ever forget your password, you can quickly reset it using your mobile number and OTP verification.",
+  },
+  {
+    id: 6,
+    question: "Which games can I play?",
+    answer: "Milwin features a huge collection of classic casino games, modern video slots, and live multiplayer card games. Popular titles include Teen Patti, Roulette, Color Prediction, Dragon vs Tiger, Mines, and Crash games. New games and features are regularly added to keep the gaming experience fresh and entertaining.",
+  },
+  {
+    id: 7,
+    question: "How do I deposit?",
+    answer: "To add funds, navigate to the Deposit section inside the app and select your preferred payment method such as JazzCash or Easypaisa. Please check the deposit page for current limits and minimum amounts before confirming your transaction. Funds are credited to your game wallet immediately after confirmation.",
+  },
+  {
+    id: 8,
+    question: "How do I withdraw?",
+    answer: "Go to the Withdraw section, enter your JazzCash or Easypaisa account title and mobile number, and enter the amount you want to cash out. Please check the withdraw page for current limits and processing times before submitting your request. Your payout will be transferred safely directly to your mobile wallet.",
+  },
+  {
+    id: 9,
+    question: "Is Milwin real or fake?",
+    answer: "Milwin Game is a genuine and verified real-cash gaming platform trusted by thousands of active players in Pakistan. Real winnings are paid out reliably via verified mobile wallet services like JazzCash and Easypaisa. Players consistently receive their earnings and daily bonuses without delays.",
+  },
+  {
+    id: 10,
+    question: "Is it safe?",
+    answer: "Yes, Milwin utilizes advanced data encryption protocols to safeguard your personal credentials and financial transactions. The application is verified 100% virus-free and malware-free for Android devices. You can play, deposit, and withdraw with complete peace of mind.",
+  },
+  {
+    id: 11,
+    question: "Can I play on iPhone / iOS?",
+    answer: "While the native APK is designed for Android, iPhone and iPad users can easily enjoy Milwin via the iOS Web App. Simply visit milwingames.pk in Safari, tap the Share icon, and select 'Add to Home Screen' to launch it like an app. You can play all games and manage your wallet smoothly in your mobile browser.",
+  },
+  {
+    id: 12,
+    question: "Withdrawal delayed — what to do?",
+    answer: "Withdrawals are normally processed quickly, but temporary delays can occur due to mobile network congestion or wallet maintenance. First, check your transaction history and account details to ensure your wallet information was entered correctly. If the delay persists, contact our 24/7 customer support team with your transaction ID for prompt resolution.",
   },
 ];
 

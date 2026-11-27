@@ -59,7 +59,6 @@ export default function DepositPage() {
       steps: [
         "Open the EasyPaisa app on your phone or visit the nearest EasyPaisa retailer.",
         "Select Send Money or Mobile Account Transfer from the menu.",
-        "Enter Milwin's registered EasyPaisa account number as the recipient.",
         "Type in the exact deposit amount you wish to add to your wallet.",
         "Verify all details and confirm the transaction using your account PIN.",
         "Save the confirmation SMS or screenshot — it includes your Transaction ID.",
@@ -77,11 +76,9 @@ export default function DepositPage() {
       steps: [
         "Log in to your Internet Banking portal or visit your nearest bank branch.",
         "Select Fund Transfer → IBFT (Inter-Bank Funds Transfer).",
-        "Enter Milwin's official bank account number and IBAN provided on the website.",
         "In the payment remarks or narration field, write your Milwin User ID.",
         "Enter the exact amount, review the details, and authorize the transfer.",
         "Save the bank receipt or take a screenshot of the confirmation.",
-        "Send the payment proof via Milwin WhatsApp Support. Your balance will be updated after manual verification.",
       ],
     },
   ];
@@ -91,8 +88,6 @@ export default function DepositPage() {
     "Save a screenshot of every transaction for your own records in case of disputes.",
     "Deposits via JazzCash and EasyPaisa are processed automatically — no manual approval needed.",
     "The system runs 24/7, so you can deposit anytime — even on weekends and public holidays.",
-    "Only use Milwin's official account numbers listed on this website to avoid fraud.",
-    "If your balance doesn't update within 10 minutes, contact WhatsApp Support immediately with your transaction proof.",
   ];
 
   const faqs = [
@@ -110,7 +105,7 @@ export default function DepositPage() {
     },
     {
       q: "What should I do if my deposit doesn't arrive?",
-      a: "Send your transaction screenshot and Transaction ID to Milwin's WhatsApp Support team. They're available 24/7 and typically resolve issues within 15 minutes.",
+      a: "Save your transaction screenshot and Transaction ID, and reach out via our 24/7 in-app support or the Contact Us page so our team can assist you.",
     },
     {
       q: "How do I claim the First Deposit Bonus?",

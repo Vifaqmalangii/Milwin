@@ -5,12 +5,12 @@ import Image from "next/image";
 import { FaShieldAlt } from "react-icons/fa";
 
 export default function Footer() {
-  const handleGameScroll = (e: React.MouseEvent<HTMLAnchorElement>) => {
-    const el = document.getElementById("top-games");
+  const handleAnchorScroll = (e: React.MouseEvent<HTMLAnchorElement>, targetId: string, hash: string) => {
+    const el = document.getElementById(targetId);
     if (el) {
       e.preventDefault();
       el.scrollIntoView({ behavior: "smooth" });
-      window.history.pushState(null, "", "#top-games");
+      window.history.pushState(null, "", hash);
     }
   };
 
@@ -40,6 +40,7 @@ export default function Footer() {
               <Link href="/" className="hover:text-amber-400 transition-colors">Home</Link>
               <Link href="/about" className="hover:text-amber-400 transition-colors">About Us</Link>
               <Link href="/blog" className="hover:text-amber-400 transition-colors">Blog</Link>
+              <Link href="/#faq" onClick={(e) => handleAnchorScroll(e, "faq", "#faq")} className="hover:text-amber-400 transition-colors">FAQ</Link>
               <Link href="/contact" className="hover:text-amber-400 transition-colors">Contact Us</Link>
             </nav>
           </div>
@@ -48,10 +49,10 @@ export default function Footer() {
           <div className="flex flex-col gap-3">
             <h3 className="text-white font-bold text-sm">Games</h3>
             <nav className="flex flex-col gap-2">
-              <Link href="/#top-games" onClick={handleGameScroll} className="hover:text-amber-400 transition-colors">Teen Patti</Link>
-              <Link href="/#top-games" onClick={handleGameScroll} className="hover:text-amber-400 transition-colors">Slots</Link>
-              <Link href="/#top-games" onClick={handleGameScroll} className="hover:text-amber-400 transition-colors">Roulette</Link>
-              <Link href="/#top-games" onClick={handleGameScroll} className="hover:text-amber-400 transition-colors">All Games</Link>
+              <Link href="/games/teen-patti" className="hover:text-amber-400 transition-colors">Teen Patti</Link>
+              <Link href="/games/slots" className="hover:text-amber-400 transition-colors">Slots</Link>
+              <Link href="/games/roulette" className="hover:text-amber-400 transition-colors">Roulette</Link>
+              <Link href="/#top-games" onClick={(e) => handleAnchorScroll(e, "top-games", "#top-games")} className="hover:text-amber-400 transition-colors">All Games</Link>
             </nav>
           </div>
 
@@ -60,9 +61,10 @@ export default function Footer() {
             <h3 className="text-white font-bold text-sm">Account</h3>
             <nav className="flex flex-col gap-2">
               <Link href="/download" className="hover:text-amber-400 transition-colors">Download APK</Link>
+              <Link href="/deposit" className="hover:text-amber-400 transition-colors">Deposit</Link>
+              <Link href="/withdraw" className="hover:text-amber-400 transition-colors">Withdraw</Link>
               <Link href="/register" className="hover:text-amber-400 transition-colors">Sign Up</Link>
               <Link href="/login" className="hover:text-amber-400 transition-colors">Login</Link>
-              <Link href="/deposit" className="hover:text-amber-400 transition-colors">Deposit</Link>
             </nav>
           </div>
 

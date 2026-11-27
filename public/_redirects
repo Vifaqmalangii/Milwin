@@ -3,10 +3,3 @@
 /%22%3EOnline / 301!
 /">online / 301!
 /%22%3Eonline / 301!
-
-# 301 Permanent Redirects for nonexistent game pages & sitemap
-/games/teen-patti / 301!
-/games/slots / 301!
-/games/roulette / 301!
-/games/* / 301!
-/games-sitemap.xml /sitemap.xml 301!

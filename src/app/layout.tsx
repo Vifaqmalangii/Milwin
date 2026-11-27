@@ -5,11 +5,11 @@ import "./globals.css";
 export const metadata: Metadata = {
   metadataBase: new URL("https://milwingames.pk"),
   title: {
-    default: "Milwin Game Download Official App - Play & Earn Real Cash",
+    default: "Milwin Game Download Official APK — Play & Earn Real Cash | Latest Version",
     template: "%s | Milwin Game",
   },
-  description: "Download the latest Milwin APK for Android and enjoy Teen Patti, Slots, Roulette, and more. Play casino games, win real money, and get fast withdrawals.",
-  keywords: "milwin game, milwin apk, online casino pakistan, teen patti game, slots game, casino app android, real money games, fast withdrawal casino",
+  description: "Download Milwin Game Official APK (Latest Version v6.9.116) for Android. Play Teen Patti & Slots to earn real cash with instant JazzCash & Easypaisa withdrawals!",
+  keywords: "milwin game, mil win, mil win game, mil win game download, milwin apk, online casino pakistan, teen patti game, slots game, casino app android, real money games, fast withdrawal casino",
   authors: [{ name: "Milwin Gaming Team" }],
   creator: "Milwin Game",
   publisher: "Milwin Game",
@@ -28,8 +28,8 @@ export const metadata: Metadata = {
     locale: "en_US",
     url: "https://milwingames.pk",
     siteName: "Milwin Game",
-    title: "Milwin Game Download Official App - Play & Earn Real Cash",
-    description: "Download Milwin APK and earn real money playing casino games. Teen Patti, Slots, Roulette with instant withdrawals.",
+    title: "Milwin Game Download Official APK — Play & Earn Real Cash | Latest Version",
+    description: "Download Milwin Game Official APK (Latest Version v6.9.116) for Android. Play Teen Patti & Slots to earn real cash with instant JazzCash & Easypaisa withdrawals.",
     images: [
       {
         url: "https://milwingames.pk/og-image.png",
@@ -42,8 +42,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Milwin Game - Online Casino App",
-    description: "Play casino games and earn real cash on Milwin. Download APK now!",
+    title: "Milwin Game Download Official APK — Play & Earn Real Cash",
+    description: "Download Milwin Game APK (Latest Version v6.9.116). Play casino games, earn real cash & get instant withdrawals!",
     images: ["https://milwingames.pk/twitter-image.png"],
     creator: "@milwingame",
   },
