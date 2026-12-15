@@ -34,7 +34,15 @@ export default function AboutSection() {
             </p>
 
             <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
-              Furthermore, the game also has a fast withdrawal system. Users can get their money quickly using JazzCash, EasyPaisa, or bank transfer. The application gives bonuses and rewards, including daily login rewards, deposit bonuses, and referral rewards. These rewards help players earn more cash and enjoy extra chances to play. It works well even on slow internet, so gameplay is smooth. The Milwin Game is safe and secure, providing real earning opportunities for everyone.
+              Furthermore, the game also has a fast{" "}
+              <Link href="/withdraw" className="text-amber-400 hover:underline font-semibold">
+                withdrawal
+              </Link>{" "}
+              system. Users can get their money quickly using JazzCash, EasyPaisa, or bank transfer. The application gives bonuses and rewards, including daily login rewards,{" "}
+              <Link href="/deposit" className="text-amber-400 hover:underline font-semibold">
+                deposit
+              </Link>{" "}
+              bonuses, and referral rewards. These rewards help players earn more cash and enjoy extra chances to play. It works well even on slow internet, so gameplay is smooth. The Milwin Game is safe and secure, providing real earning opportunities for everyone.
             </p>
 
             <p className="text-slate-300 leading-relaxed text-sm sm:text-base">

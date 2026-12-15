@@ -68,7 +68,7 @@ export default function DownloadPage() {
         {/* Primary Download CTA Button */}
         <div className="flex justify-center mb-8">
           <a
-            href="http://www.5555pk19.com/?r=cns4813"
+            href="https://milvipapp.com/?dl=e0c3wx"
             target="_blank"
             rel="noopener noreferrer"
             className="w-full sm:w-auto px-10 py-4 bg-gradient-to-r from-amber-400 via-amber-500 to-amber-600 hover:from-amber-500 hover:to-amber-700 text-black font-extrabold rounded-2xl shadow-xl shadow-amber-500/25 uppercase tracking-wider text-base flex items-center justify-center gap-2 transform hover:scale-105 active:scale-95 transition-all"

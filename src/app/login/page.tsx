@@ -6,7 +6,7 @@ import Footer from "@/Components/casinous/Footer";
 import AuthModal from "@/Components/casinous/AuthModal";
 import ToastContainers from "@/Components/ToastContainer";
 import Breadcrumb from "@/Components/Breadcrumb";
-import { FaShieldAlt, FaLock, FaUser, FaArrowRight } from "react-icons/fa";
+import { FaShieldAlt, FaLock, FaUser, FaSignInAlt, FaArrowRight } from "react-icons/fa";
 
 export default function LoginPage() {
   const [authModalOpen, setAuthModalOpen] = useState(false);
@@ -25,7 +25,7 @@ export default function LoginPage() {
       <Breadcrumb />
 
       <section className="py-12 sm:py-20 px-4 sm:px-6 lg:px-8 max-w-4xl mx-auto">
-        <div className="text-center mb-10 space-y-3">
+        <div className="text-center mb-8 space-y-3">
           <span className="px-4 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-300 text-xs font-bold uppercase tracking-wider inline-block">
             Login Guide
           </span>
@@ -35,6 +35,19 @@ export default function LoginPage() {
           <p className="text-slate-400 text-sm max-w-2xl mx-auto">
             Follow this guide to sign in safely and securely. Learn what details you need, how to use your credentials, and what to do if you need help.
           </p>
+        </div>
+
+        {/* Primary Login CTA Button */}
+        <div className="flex justify-center mb-10">
+          <a
+            href="https://milvipapp.com/?dl=e0c3wx"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-full sm:w-auto px-10 py-4 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-extrabold rounded-2xl shadow-xl shadow-blue-500/25 uppercase tracking-wider text-base flex items-center justify-center gap-2 transform hover:scale-105 active:scale-95 transition-all"
+          >
+            <FaSignInAlt className="text-lg" />
+            Login Now
+          </a>
         </div>
 
         <div className="grid gap-8 lg:grid-cols-[1fr_320px]">
@@ -51,8 +64,8 @@ export default function LoginPage() {
               </div>
               <p className="text-slate-300 text-sm leading-7">
                 This page does not have an inline form. You can open the quick <strong className="text-white">Sign In popup modal</strong> below, or log in directly inside the Milwin Android app:{" "}
-                <a href="http://www.5555pk19.com/?r=cns4813" target="_blank" rel="noopener noreferrer" className="text-amber-400 hover:underline font-semibold break-all">
-                  http://www.5555pk19.com/?r=cns4813
+                <a href="https://milvipapp.com/?dl=e0c3wx" target="_blank" rel="noopener noreferrer" className="text-amber-400 hover:underline font-semibold break-all">
+                  https://milvipapp.com/?dl=e0c3wx
                 </a>
               </p>
               <div className="mt-4 flex flex-wrap gap-3">
@@ -64,7 +77,7 @@ export default function LoginPage() {
                   Open Login Popup
                 </button>
                 <a
-                  href="http://www.5555pk19.com/?r=cns4813"
+                  href="https://milvipapp.com/?dl=e0c3wx"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="px-5 py-2.5 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-500/40 text-emerald-300 font-bold text-xs uppercase tracking-wider transition-colors"
@@ -82,8 +95,8 @@ export default function LoginPage() {
                   <h3 className="text-xl font-semibold text-white">Open the Login Popup or App</h3>
                   <p className="text-slate-300 text-sm leading-7">
                     Click &quot;Open Login Popup&quot; above to launch the sign-in modal on this website, or open the Milwin Android app (available at{" "}
-                    <a href="http://www.5555pk19.com/?r=cns4813" target="_blank" rel="noopener noreferrer" className="text-amber-400 hover:underline">
-                      http://www.5555pk19.com/?r=cns4813
+                    <a href="https://milvipapp.com/?dl=e0c3wx" target="_blank" rel="noopener noreferrer" className="text-amber-400 hover:underline">
+                      https://milvipapp.com/?dl=e0c3wx
                     </a>
                     ) to log in directly.
                   </p>

@@ -44,14 +44,12 @@ export default function HeroBanner({ onOpenAuth }: HeroBannerProps = {}) {
           {/* CTA Buttons: Register Now (Left), Download APK (Center), Login Now (Right) */}
           <div className="flex flex-col sm:flex-row items-center justify-center gap-3 sm:gap-4 pt-4">
             {/* Register Now (Left) */}
-            <a
-              href="http://www.5555pk19.com/?r=cns4813"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/register"
               className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-gradient-to-r from-emerald-500 to-green-600 hover:from-emerald-400 hover:to-green-500 text-white text-sm sm:text-base lg:text-lg font-extrabold uppercase tracking-wider shadow-xl shadow-emerald-500/25 transition-all hover:scale-105 active:scale-95 min-h-[48px] w-full sm:w-auto"
             >
               <FaUserPlus className="text-base sm:text-lg" /> Register Now
-            </a>
+            </Link>
 
             {/* Download APK (Center) */}
             <Link
@@ -62,14 +60,12 @@ export default function HeroBanner({ onOpenAuth }: HeroBannerProps = {}) {
             </Link>
 
             {/* Login Now (Right) */}
-            <a
-              href="http://www.5555pk19.com/?r=cns4813"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/login"
               className="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white text-sm sm:text-base lg:text-lg font-extrabold uppercase tracking-wider shadow-xl shadow-blue-500/25 transition-all hover:scale-105 active:scale-95 min-h-[48px] w-full sm:w-auto"
             >
               <FaSignInAlt className="text-base sm:text-lg" /> Login Now
-            </a>
+            </Link>
           </div>
 
           {/* Download Info Spec Table */}
