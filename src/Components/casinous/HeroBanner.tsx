@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { FaArrowDown, FaUserPlus, FaSignInAlt } from "react-icons/fa";
+import styles from "./surface.module.css";
 
 interface HeroBannerProps {
   onOpenAuth?: (mode: "signin" | "signup") => void;
@@ -9,7 +10,7 @@ interface HeroBannerProps {
 export default function HeroBanner({ onOpenAuth }: HeroBannerProps = {}) {
 
   return (
-    <section id="home" className="relative flex items-center justify-center py-10 sm:py-12 lg:py-16 overflow-hidden">
+    <section id="home" className={`${styles.heroSurface} flex items-center justify-center py-10 sm:py-12 lg:py-16 overflow-hidden`}>
       {/* Background Image with Dark Gradient Overlays */}
       <div className="absolute inset-0 z-0">
         <Image
@@ -33,7 +34,7 @@ export default function HeroBanner({ onOpenAuth }: HeroBannerProps = {}) {
         <div className="space-y-6">
           {/* Main Headline */}
           <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black uppercase leading-tight tracking-tight text-white drop-shadow-lg">
-            Milwin <span className="text-gold-gradient">Game Download</span> Official App Latest v6.9.116 For Android
+            Milwin <span className={styles.goldText}>Game Download</span> Official App Latest v6.9.116 For Android
           </h1>
 
           {/* Subheading */}
@@ -54,7 +55,7 @@ export default function HeroBanner({ onOpenAuth }: HeroBannerProps = {}) {
             {/* Download APK (Center) */}
             <Link
               href="/download"
-              className="inline-flex items-center justify-center gap-2 sm:gap-3 px-8 sm:px-10 lg:px-12 py-3.5 sm:py-4 rounded-full btn-gold text-base sm:text-lg font-extrabold uppercase tracking-wider shadow-2xl shadow-amber-500/40 transition-all hover:scale-105 active:scale-95 min-h-[48px] w-full sm:w-auto"
+              className={`inline-flex items-center justify-center gap-2 sm:gap-3 px-8 sm:px-10 lg:px-12 py-3.5 sm:py-4 rounded-full ${styles.goldButton} text-base sm:text-lg font-extrabold uppercase tracking-wider shadow-2xl shadow-amber-500/40 transition-all hover:scale-105 active:scale-95 min-h-[48px] w-full sm:w-auto`}
             >
               <FaArrowDown className="text-lg sm:text-xl" /> DOWNLOAD APK
             </Link>

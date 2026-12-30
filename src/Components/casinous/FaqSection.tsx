@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { FaChevronDown, FaQuestionCircle } from "react-icons/fa";
+import styles from "./surface.module.css";
 
 interface FaqItem {
   id: number;
@@ -94,7 +95,7 @@ export default function FaqSection() {
   };
 
   return (
-    <section id="faq" className="py-10 sm:py-12 lg:py-14 bg-[#0d121d] relative overflow-hidden">
+    <section id="faq" className={`${styles.faqSurface} py-10 sm:py-12 lg:py-14 bg-[#0d121d] overflow-hidden`}>
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
@@ -106,7 +107,7 @@ export default function FaqSection() {
             Got Questions?
           </span>
           <h2 className="text-3xl sm:text-4xl lg:text-5xl font-black uppercase text-white tracking-wide">
-            Frequently Asked <span className="text-gold-gradient">Questions</span>
+            Frequently Asked <span className={styles.goldText}>Questions</span>
           </h2>
           <p className="text-slate-400 text-sm sm:text-base">
             Everything you need to know about playing, depositing, and winning on Milwin.
@@ -153,7 +154,7 @@ export default function FaqSection() {
         {/* Need More Help Section */}
         <div className="max-w-3xl mx-auto p-6 sm:p-8 rounded-2xl bg-gradient-to-r from-[#131927] to-[#0a0d14] border border-amber-500/20 text-center space-y-5">
           <h3 className="text-xl sm:text-2xl font-black uppercase text-white tracking-wide">
-            Didn&apos;t find your <span className="text-gold-gradient">answer?</span>
+            Didn&apos;t find your <span className={styles.goldText}>answer?</span>
           </h3>
           <p className="text-slate-300 text-sm sm:text-base">
             Check out our detailed guides or contact our 24/7 support team for immediate assistance.
