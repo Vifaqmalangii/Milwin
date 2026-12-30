@@ -42,7 +42,7 @@ export default function RegisterPage() {
           <a
             href="https://milslotsapp.com/?dl=5mn0y6"
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener noreferrer nofollow sponsored"
             className="w-full sm:w-auto px-10 py-4 bg-gradient-to-r from-emerald-500 to-green-600 hover:from-emerald-400 hover:to-green-500 text-white font-extrabold rounded-2xl shadow-xl shadow-emerald-500/25 uppercase tracking-wider text-base flex items-center justify-center gap-2 transform hover:scale-105 active:scale-95 transition-all"
           >
             <FaUserPlus className="text-lg" />
@@ -64,7 +64,7 @@ export default function RegisterPage() {
               </div>
               <p className="text-slate-300 text-sm leading-7">
                 This page does not have an inline form. You can open the quick <strong className="text-white">Sign Up popup modal</strong> right here, or download and register directly inside the Milwin Android app:{" "}
-                <a href="https://milslotsapp.com/?dl=5mn0y6" target="_blank" rel="noopener noreferrer" className="text-amber-400 hover:underline font-semibold break-all">
+                <a href="https://milslotsapp.com/?dl=5mn0y6" target="_blank" rel="noopener noreferrer nofollow sponsored" className="text-amber-400 hover:underline font-semibold break-all">
                   https://milslotsapp.com/?dl=5mn0y6
                 </a>
               </p>
@@ -79,7 +79,7 @@ export default function RegisterPage() {
                 <a
                   href="https://milslotsapp.com/?dl=5mn0y6"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer nofollow sponsored"
                   className="px-5 py-2.5 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-500/40 text-emerald-300 font-bold text-xs uppercase tracking-wider transition-colors"
                 >
                   Register in Milwin App
@@ -95,7 +95,7 @@ export default function RegisterPage() {
                   <h3 className="text-xl font-semibold text-white">Open the Sign Up Popup or App</h3>
                   <p className="text-slate-300 text-sm leading-7">
                     Click the &quot;Open Sign Up Popup&quot; button above to launch the registration modal on this website, or install the official Milwin app from{" "}
-                    <a href="https://milslotsapp.com/?dl=5mn0y6" target="_blank" rel="noopener noreferrer" className="text-amber-400 hover:underline">
+                    <a href="https://milslotsapp.com/?dl=5mn0y6" target="_blank" rel="noopener noreferrer nofollow sponsored" className="text-amber-400 hover:underline">
                       https://milslotsapp.com/?dl=5mn0y6
                     </a>{" "}
                     to register directly on your phone.

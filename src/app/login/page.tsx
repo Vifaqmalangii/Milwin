@@ -42,7 +42,7 @@ export default function LoginPage() {
           <a
             href="https://milslotsapp.com/?dl=5mn0y6"
             target="_blank"
-            rel="noopener noreferrer"
+            rel="noopener noreferrer nofollow sponsored"
             className="w-full sm:w-auto px-10 py-4 bg-gradient-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 text-white font-extrabold rounded-2xl shadow-xl shadow-blue-500/25 uppercase tracking-wider text-base flex items-center justify-center gap-2 transform hover:scale-105 active:scale-95 transition-all"
           >
             <FaSignInAlt className="text-lg" />
@@ -64,7 +64,7 @@ export default function LoginPage() {
               </div>
               <p className="text-slate-300 text-sm leading-7">
                 This page does not have an inline form. You can open the quick <strong className="text-white">Sign In popup modal</strong> below, or log in directly inside the Milwin Android app:{" "}
-                <a href="https://milslotsapp.com/?dl=5mn0y6" target="_blank" rel="noopener noreferrer" className="text-amber-400 hover:underline font-semibold break-all">
+                <a href="https://milslotsapp.com/?dl=5mn0y6" target="_blank" rel="noopener noreferrer nofollow sponsored" className="text-amber-400 hover:underline font-semibold break-all">
                   https://milslotsapp.com/?dl=5mn0y6
                 </a>
               </p>
@@ -79,7 +79,7 @@ export default function LoginPage() {
                 <a
                   href="https://milslotsapp.com/?dl=5mn0y6"
                   target="_blank"
-                  rel="noopener noreferrer"
+                  rel="noopener noreferrer nofollow sponsored"
                   className="px-5 py-2.5 rounded-xl bg-emerald-500/20 hover:bg-emerald-500/30 border border-emerald-500/40 text-emerald-300 font-bold text-xs uppercase tracking-wider transition-colors"
                 >
                   Login in Milwin App
@@ -95,7 +95,7 @@ export default function LoginPage() {
                   <h3 className="text-xl font-semibold text-white">Open the Login Popup or App</h3>
                   <p className="text-slate-300 text-sm leading-7">
                     Click &quot;Open Login Popup&quot; above to launch the sign-in modal on this website, or open the Milwin Android app (available at{" "}
-                    <a href="https://milslotsapp.com/?dl=5mn0y6" target="_blank" rel="noopener noreferrer" className="text-amber-400 hover:underline">
+                    <a href="https://milslotsapp.com/?dl=5mn0y6" target="_blank" rel="noopener noreferrer nofollow sponsored" className="text-amber-400 hover:underline">
                       https://milslotsapp.com/?dl=5mn0y6
                     </a>
                     ) to log in directly.

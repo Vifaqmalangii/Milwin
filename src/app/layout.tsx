@@ -32,11 +32,11 @@ export const metadata: Metadata = {
     description: "Download Milwin Game Official APK (Latest Version v6.9.116) for Android. Play Teen Patti & Slots to earn real cash with instant JazzCash & Easypaisa withdrawals.",
     images: [
       {
-        url: "https://milwingames.pk/og-image.png",
-        width: 1200,
-        height: 630,
+        url: "https://milwingames.pk/herobg.webp",
+        width: 1024,
+        height: 370,
         alt: "Milwin Game Official App",
-        type: "image/png",
+        type: "image/webp",
       },
     ],
   },
@@ -44,8 +44,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Milwin Game Download Official APK — Play & Earn Real Cash",
     description: "Download Milwin Game APK (Latest Version v6.9.116). Play casino games, earn real cash & get instant withdrawals!",
-    images: ["https://milwingames.pk/twitter-image.png"],
-    creator: "@milwingame",
+    images: ["https://milwingames.pk/herobg.webp"],
   },
   alternates: {
     canonical: "./",
@@ -61,9 +60,6 @@ export const metadata: Metadata = {
       "max-snippet": -1,
     },
   },
-  verification: {
-    google: "your-google-verification-code",
-  },
 };
 
 export default function RootLayout({
@@ -76,17 +72,12 @@ export default function RootLayout({
     "@type": "Organization",
     "name": "Milwin Game",
     "url": "https://milwingames.pk",
-    "logo": "https://milwingames.pk/logo.png",
+    "logo": "https://milwingames.pk/logo512.png",
     "description": "Pakistan's #1 trusted online casino platform with instant withdrawals",
-    "sameAs": [
-      "https://facebook.com/milwingame",
-      "https://twitter.com/milwingame",
-      "https://instagram.com/milwingame"
-    ],
     "contactPoint": {
       "@type": "ContactPoint",
       "contactType": "Customer Support",
-      "telephone": "+92-XXX-XXXX",
+      "url": "https://milwingames.pk/contact",
       "areaServed": "PK",
       "availableLanguage": ["en"]
     }

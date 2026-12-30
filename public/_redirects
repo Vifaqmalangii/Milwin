@@ -3,3 +3,17 @@
 /%22%3EOnline / 301!
 /">online / 301!
 /%22%3Eonline / 301!
+
+# 301 Permanent Redirects for old slugs & removed sitemaps
+/about-us /about 301!
+/about-us/ /about 301!
+/withdraw-money /withdraw 301!
+/withdraw-money/ /withdraw 301!
+/deposit-money /deposit 301!
+/deposit-money/ /deposit 301!
+/contact-us /contact 301!
+/contact-us/ /contact 301!
+/games / 301!
+/games/ / 301!
+/games-sitemap.xml /sitemap.xml 301!
+/legal-sitemap.xml /sitemap.xml 301!

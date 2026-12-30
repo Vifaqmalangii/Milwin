@@ -2,16 +2,12 @@ export const dynamic = "force-static";
 
 export async function GET() {
   const baseUrl = 'https://milwingames.pk';
-  const lastModified = new Date().toISOString();
+  const lastModified = '2026-12-31';
 
   const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>${baseUrl}/sitemap.xml</loc>
-    <lastmod>${lastModified}</lastmod>
-  </sitemap>
-  <sitemap>
-    <loc>${baseUrl}/legal-sitemap.xml</loc>
     <lastmod>${lastModified}</lastmod>
   </sitemap>
 </sitemapindex>`;

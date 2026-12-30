@@ -31,6 +31,79 @@
   status = 301
   force = true
 
+# 301 Permanent Redirects for old slugs & removed sitemaps
+[[redirects]]
+  from = "/about-us"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/about-us/"
+  to = "/about"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/withdraw-money"
+  to = "/withdraw"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/withdraw-money/"
+  to = "/withdraw"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/deposit-money"
+  to = "/deposit"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/deposit-money/"
+  to = "/deposit"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact-us"
+  to = "/contact"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/contact-us/"
+  to = "/contact"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/games"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/games/"
+  to = "/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/games-sitemap.xml"
+  to = "/sitemap.xml"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/legal-sitemap.xml"
+  to = "/sitemap.xml"
+  status = 301
+  force = true
+
 [[headers]]
   for = "/*"
   [headers.values]
