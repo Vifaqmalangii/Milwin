@@ -112,3 +112,63 @@
     X-Content-Type-Options = "nosniff"
     X-XSS-Protection = "1; mode=block"
     Referrer-Policy = "strict-origin-when-cross-origin"
+
+# Browser-enforced image hotlink protection (CORP) for site & game images
+[[headers]]
+  for = "/game-images/*"
+  [headers.values]
+    Cross-Origin-Resource-Policy = "same-site"
+
+[[headers]]
+  for = "/images/*"
+  [headers.values]
+    Cross-Origin-Resource-Policy = "same-site"
+
+[[headers]]
+  for = "/top-game-images-1/*"
+  [headers.values]
+    Cross-Origin-Resource-Policy = "same-site"
+
+[[headers]]
+  for = "/aboutmilwin.webp"
+  [headers.values]
+    Cross-Origin-Resource-Policy = "same-site"
+
+[[headers]]
+  for = "/hero-image-1.webp"
+  [headers.values]
+    Cross-Origin-Resource-Policy = "same-site"
+
+[[headers]]
+  for = "/milwinlogo.webp"
+  [headers.values]
+    Cross-Origin-Resource-Policy = "same-site"
+
+# Edge-level Referer hotlink protection (allows Googlebot, search engines, direct & own domain)
+[[edge_functions]]
+  function = "hotlink-protect"
+  path = "/game-images/*"
+
+[[edge_functions]]
+  function = "hotlink-protect"
+  path = "/images/*"
+
+[[edge_functions]]
+  function = "hotlink-protect"
+  path = "/top-game-images-1/*"
+
+[[edge_functions]]
+  function = "hotlink-protect"
+  path = "/aboutmilwin.webp"
+
+[[edge_functions]]
+  function = "hotlink-protect"
+  path = "/hero-image-1.webp"
+
+[[edge_functions]]
+  function = "hotlink-protect"
+  path = "/milwinlogo.webp"
+
+[[edge_functions]]
+  function = "hotlink-protect"
+  path = "/herobg.webp"
