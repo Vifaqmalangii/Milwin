@@ -1,7 +1,6 @@
 "use client";
 
 import Link from "next/link";
-import styles from "./surface.module.css";
 
 interface HowToPlayProps {
   onOpenAuth: (mode: "signin" | "signup") => void;
@@ -9,13 +8,13 @@ interface HowToPlayProps {
 
 export default function HowToPlay({ onOpenAuth }: HowToPlayProps) {
   return (
-    <section id="how-to-play" className={`${styles.guideSurface} py-10 sm:py-12 lg:py-14 bg-[#0a0d14] overflow-hidden`}>
+    <section id="how-to-play" className="py-10 sm:py-12 lg:py-14 bg-[#0a0d14] relative overflow-hidden">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="p-6 sm:p-10 rounded-2xl bg-[#0d121d] border border-amber-500/20 shadow-xl shadow-amber-500/5 space-y-6">
           {/* Heading */}
           <div className="space-y-1">
             <h2 className="text-2xl sm:text-3xl font-black uppercase text-white tracking-wide">
-              <span className={styles.goldText}>Conclusion</span>
+              <span className="text-gold-gradient">Conclusion</span>
             </h2>
           </div>
 

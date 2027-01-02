@@ -3,7 +3,6 @@
 import { useEffect, type ReactNode } from "react";
 import { StoreProvider } from "@/context/Store";
 import ToastContainers from "@/Components/ToastContainer";
-import ContentProtection from "@/Components/ContentProtection";
 
 export default function Providers({ children }: { children: ReactNode }) {
   useEffect(() => {
@@ -33,7 +32,6 @@ export default function Providers({ children }: { children: ReactNode }) {
 
   return (
     <StoreProvider>
-      <ContentProtection />
       <ToastContainers />
       {children}
     </StoreProvider>

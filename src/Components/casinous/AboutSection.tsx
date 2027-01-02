@@ -1,10 +1,9 @@
 import Link from "next/link";
 import Image from "next/image";
-import styles from "./surface.module.css";
 
 export default function AboutSection() {
   return (
-    <section id="about" className={`${styles.aboutSurface} py-10 sm:py-12 lg:py-14 bg-[#0d121d] overflow-hidden`}>
+    <section id="about" className="py-10 sm:py-12 lg:py-14 bg-[#0d121d] relative overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           {/* Left Column Graphic */}
@@ -27,7 +26,7 @@ export default function AboutSection() {
           {/* Right Column Content */}
           <div className="space-y-6 order-1 lg:order-2">
             <h2 className="text-4xl font-black uppercase text-white tracking-wide">
-              About <span className={styles.goldText}>Milwin Game</span>
+              About <span className="text-gold-gradient">Milwin Game</span>
             </h2>
 
             <p className="text-slate-300 leading-relaxed text-sm sm:text-base">

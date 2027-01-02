@@ -1,16 +1,15 @@
 import Link from "next/link";
 import { FaStar, FaGift, FaShieldAlt, FaBolt, FaWallet } from "react-icons/fa";
-import styles from "./surface.module.css";
 
 export default function WhyChooseUs() {
   return (
-    <section id="why-us" className={`${styles.whySurface} py-10 sm:py-12 lg:py-14 bg-[#0d121d] overflow-hidden`}>
+    <section id="why-us" className="py-10 sm:py-12 lg:py-14 bg-[#0d121d] relative overflow-hidden">
       <div className="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 space-y-6 sm:space-y-8">
 
         {/* Section Header */}
         <div className="text-center max-w-3xl mx-auto space-y-2 mb-4">
           <h2 className="text-3xl sm:text-4xl font-black uppercase text-white tracking-wide">
-            Why Players Choose <span className={styles.goldText}>Mil Win Game</span>
+            Why Players Choose <span className="text-gold-gradient">Mil Win Game</span>
           </h2>
           <p className="text-slate-400 text-sm sm:text-base">
             Discover why millions of Pakistani players trust Milwin for transparent real-money gaming and daily cash rewards.
@@ -24,7 +23,7 @@ export default function WhyChooseUs() {
               <FaStar />
             </div>
             <h3 className="text-xl sm:text-2xl font-black uppercase text-white tracking-wide">
-              Why Milwin Game is <span className={styles.goldText}>More Popular</span> than Other Casino Games?
+              Why Milwin Game is <span className="text-gold-gradient">More Popular</span> than Other Casino Games?
             </h3>
           </div>
           <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
@@ -48,7 +47,7 @@ export default function WhyChooseUs() {
               <FaGift />
             </div>
             <h3 className="text-xl sm:text-2xl font-black uppercase text-white tracking-wide">
-              Daily Login Bonus in <span className={styles.goldText}>Milwin Game APK</span>
+              Daily Login Bonus in <span className="text-gold-gradient">Milwin Game APK</span>
             </h3>
           </div>
           <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
@@ -80,7 +79,7 @@ export default function WhyChooseUs() {
               <FaShieldAlt />
             </div>
             <h3 className="text-xl sm:text-2xl font-black uppercase text-white tracking-wide">
-              Fair Gaming Standards &amp; <span className={styles.goldText}>Fast Local Payouts</span>
+              Fair Gaming Standards &amp; <span className="text-gold-gradient">Fast Local Payouts</span>
             </h3>
           </div>
           <p className="text-slate-300 leading-relaxed text-sm sm:text-base">
